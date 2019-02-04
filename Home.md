@@ -4,6 +4,4 @@
 
 The tool is a client to the IOT Edge computer.
 
-[Project Page](https://github.com/sylatupa/Digital_Multi_Tool_w_ESP32/projects/1)
-(https://github.com/sylatupa/Digital_Multi_Tool_w_ESP32/projects/1)
-````
+[Project Page](https://github.com/sylatupa/Digital_Multi_Tool_w_ESP32/projects/1?fullscreen=true)
